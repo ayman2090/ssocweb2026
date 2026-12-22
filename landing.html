@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SSOC - Welcome</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:linear-gradient(135deg,#5c0d25,#111113 65%);color:#F3EEE7;font:400 1rem/1.6 "Segoe UI",Tahoma,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 24px;border-bottom:3px solid #C29A6B}
+header img{height:64px;width:auto}
+#lang{background:none;border:1px solid #C29A6B;color:#C29A6B;border-radius:999px;padding:6px 16px;cursor:pointer;font:600 .9rem "Segoe UI",Tahoma,sans-serif}
+main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 20px}
+h1{margin:0 0 8px;font-size:clamp(1.6rem,4vw,2.6rem);line-height:1.3}
+p{margin:0 0 36px;color:#c9c1b6}
+.buttons{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;width:100%;max-width:1040px}
+.btn{flex:1 1 230px;display:block;padding:28px 24px;border-radius:16px;border:2px solid #C29A6B;text-decoration:none;color:#F3EEE7;font-weight:700;font-size:1.3rem}
+.btn small{display:block;margin-top:6px;font-weight:400;font-size:.95rem;opacity:.85}
+.btn.main{background:#C29A6B;color:#111113}
+.btn:hover{transform:translateY(-3px)}
+.btn:focus-visible,#lang:focus-visible{outline:3px solid #fff;outline-offset:3px}
+html[lang=en] .ar,html[lang=ar] .en{display:none}
+</style>
+</head>
+<body>
+<header>
+  <img src="assets/img/ssoc-logo.png" alt="SSOC">
+  <button type="button" id="lang">عربي / English</button>
+</header>
+<main>
+  <h1><span class="en">Safety and Security Operations Committee</span><span class="ar">لجنة عمليات الأمن والسلامة</span></h1>
+  <p><span class="en">Where would you like to go?</span><span class="ar">إلى أين تريد الذهاب؟</span></p>
+  <nav class="buttons">
+    <a class="btn main" href="ssocweb.html"><span class="en">View the website<small>The current SSOC website</small></span><span class="ar">عرض الموقع<small>موقع اللجنة الحالي</small></span></a>
+    <a class="btn" href="choose/index.html"><span class="en">Choose the designs<small>Pick one design for each section</small></span><span class="ar">اختيار التصاميم<small>اختر تصميمًا واحدًا لكل قسم</small></span></a>
+    <a class="btn" href="image-list.html"><span class="en">Image list<small>All website pictures and where they are used</small></span><span class="ar">قائمة الصور<small>جميع صور الموقع وأماكن استخدامها</small></span></a>
+    <a class="btn" href="user-guide.html"><span class="en">User Guide<small>How to review, choose and prepare pictures</small></span><span class="ar">دليل المستخدم<small>كيفية المراجعة والاختيار وإعداد الصور</small></span></a>
+  </nav>
+</main>
+<script>
+var H = document.documentElement;
+document.getElementById('lang').onclick = function(){ var a = H.lang !== 'ar'; H.lang = a ? 'ar' : 'en'; H.dir = a ? 'rtl' : 'ltr'; };
+</script>
+</body>
+</html>
